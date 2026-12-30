@@ -1,8 +1,9 @@
 name: GitHub-Profile-Summary-Cards
 
 on:
-  schedule: # Atualiza diariamente às 00:00 UTC
-    - cron: "0 0 * * *"
+  schedule:
+    # Atualiza uma vez por mês (dia 1 às 00:00 UTC)
+    - cron: "0 0 1 * *"
   workflow_dispatch: # Permite rodar manualmente pela aba Actions
 
 jobs:

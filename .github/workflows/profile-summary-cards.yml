@@ -19,4 +19,4 @@ jobs:
         with:
           USERNAME: ${{ github.repository_owner }}
           THEME: dracula
-          EXCLUDE: ShaderLab
+          EXCLUDE: ShaderLab,EJS
